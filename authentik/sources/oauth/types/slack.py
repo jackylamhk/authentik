@@ -82,7 +82,7 @@ class SlackOAuthRedirect(OAuthRedirect):
 
         return {
             "scope": [],
-            "user_scope": user_scopes,
+            "user_scope": " ".join(user_scopes),
         }
 
     def get_redirect_url(self, **kwargs) -> str:
